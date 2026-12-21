@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate profile graphics
 
 on:
   schedule:
@@ -14,7 +14,7 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: Platane/snk/svg-only@v3
         with:
@@ -22,6 +22,35 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Build self-hosted widget images
+        continue-on-error: true
+        env:
+          USER_NAME: ${{ github.repository_owner }}
+          REPO: ${{ github.repository }}
+        run: |
+          mkdir -p dist
+          fetch() {
+            url="$1"; out="$2"
+            if curl -fsSL --max-time 45 "$url" -o "dist/$out.tmp" && [ "$(wc -c < "dist/$out.tmp")" -gt 800 ]; then
+              mv "dist/$out.tmp" "dist/$out"
+            else
+              rm -f "dist/$out.tmp"
+              curl -fsSL --max-time 30 "https://raw.githubusercontent.com/$REPO/output/$out" -o "dist/$out" || rm -f "dist/$out"
+            fi
+          }
+          fetch "https://github-readme-stats.vercel.app/api?username=$USER_NAME&show_icons=true&include_all_commits=true&hide_border=true&title_color=a78bfa&text_color=c4b5fd&icon_color=7c3aed&bg_color=0d1117&ring_color=6d28d9&rank_icon=github" stats.svg
+          fetch "https://github-readme-stats.vercel.app/api/top-langs/?username=$USER_NAME&layout=compact&langs_count=8&hide_border=true&title_color=a78bfa&text_color=c4b5fd&bg_color=0d1117" top-langs.svg
+          fetch "https://streak-stats.demolab.com/?user=$USER_NAME&theme=dark&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=C4B5FD&currStreakNum=E9D5FF&sideNums=E9D5FF&sideLabels=C4B5FD&dates=8B5CF6" streak.svg
+          fetch "https://github-profile-trophy-mu.vercel.app/?username=$USER_NAME&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12" trophies.svg
+          fetch "https://ghchart.rshah.org/7c3aed/$USER_NAME" contribution-graph.raw.svg
+          if [ -f dist/contribution-graph.raw.svg ]; then
+            sed 's/#EEEEEE/#1e1b3a/g' dist/contribution-graph.raw.svg > dist/contribution-graph.svg
+            rm -f dist/contribution-graph.raw.svg
+          else
+            curl -fsSL --max-time 30 "https://raw.githubusercontent.com/$REPO/output/contribution-graph.svg" -o dist/contribution-graph.svg || rm -f dist/contribution-graph.svg
+          fi
+          ls -la dist
 
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:

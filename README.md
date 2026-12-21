@@ -43,7 +43,8 @@ I care about shipping complete products: clear data models, secure authenticatio
 - Full-stack delivery: React, Node.js, Express, FastAPI, Flask, Django, SQL and NoSQL databases
 - Product mindset: I try to make the thing a real user would actually want to use
 
-**Open to:** internships and full-time roles in software engineering and AI/ML.
+> [!NOTE]
+> **Open to** internships and full-time roles in software engineering and AI/ML. The fastest way to reach me is by [email](mailto:jasandeep1909@gmail.com) or [LinkedIn](https://www.linkedin.com/in/jasandeep-singh-56a340348/).
 
 ---
 
@@ -88,6 +89,9 @@ I care about shipping complete products: clear data models, secure authenticatio
 <summary><b>Atlas Room</b> &mdash; Intelligent library resource reservation system</summary>
 <br/>
 
+<img src="https://img.shields.io/badge/Node.js-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="Node.js" /> <img src="https://img.shields.io/badge/Express-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="Express" /> <img src="https://img.shields.io/badge/MongoDB-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="MongoDB" /> <img src="https://img.shields.io/badge/React-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="React" /> <img src="https://img.shields.io/badge/JWT-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="JWT" /> <img src="https://img.shields.io/badge/Tailwind-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="Tailwind" />
+
+
 Priority-ranked allocation of library rooms, with all-or-nothing group bookings, waitlists and alternative-room offers.
 
 | | |
@@ -105,6 +109,9 @@ Built as a full-stack developer (Aug 2026 &ndash; Dec 2026). Reservation allocat
 <details>
 <summary><b>GAIUS</b> &mdash; Adaptive AI technical interview platform</summary>
 <br/>
+
+<img src="https://img.shields.io/badge/Python-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="FastAPI" /> <img src="https://img.shields.io/badge/ChromaDB-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="ChromaDB" /> <img src="https://img.shields.io/badge/WebSockets-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="WebSockets" /> <img src="https://img.shields.io/badge/SQLite-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="SQLite" />
+
 
 An interview coach that adapts to the candidate, supporting both coached practice and real-interview workflows.
 
@@ -124,6 +131,9 @@ Full-stack developer and AI contributor (Jul 2026 &ndash; Aug 2026): major front
 <summary><b>CodeMentor (Raphael)</b> &mdash; AI-powered Java coding tutor</summary>
 <br/>
 
+<img src="https://img.shields.io/badge/TypeScript-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="TypeScript" /> <img src="https://img.shields.io/badge/Java-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="Java" /> <img src="https://img.shields.io/badge/Gemini-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="Gemini" /> <img src="https://img.shields.io/badge/VS%20Code%20API-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="VS Code API" />
+
+
 A VS Code extension that diagnoses Java compile and runtime errors and teaches through hints instead of fixes.
 
 | | |
@@ -141,6 +151,9 @@ Independent project (Aug 2026 &ndash; Oct 2026). Gemini responses are validated 
 <details>
 <summary><b>RISKIT</b> &mdash; AI-powered investment risk simulator</summary>
 <br/>
+
+<img src="https://img.shields.io/badge/Python-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="Python" /> <img src="https://img.shields.io/badge/Flask-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="Flask" /> <img src="https://img.shields.io/badge/React-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="React" /> <img src="https://img.shields.io/badge/Scikit--learn-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="Scikit-learn" /> <img src="https://img.shields.io/badge/Monte%20Carlo-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="Monte Carlo" />
+
 
 Classifies stocks into risk classes and simulates future outcomes. Hackathon **Top 10** finish.
 
@@ -160,6 +173,9 @@ AI/ML and full-stack contributor (Apr 2026) with an active leadership role in te
 <summary><b>Music Recommender</b> &mdash; Content-based song recommendations</summary>
 <br/>
 
+<img src="https://img.shields.io/badge/Python-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="Python" /> <img src="https://img.shields.io/badge/Scikit--learn-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="Scikit-learn" /> <img src="https://img.shields.io/badge/Flask-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="Flask" /> <img src="https://img.shields.io/badge/KNN-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="KNN" />
+
+
 | | |
 | :-- | :-- |
 | **Stack** | Python, Scikit-learn, Flask |
@@ -175,6 +191,9 @@ Machine learning project (Mar 2026 &ndash; May 2026).
 <summary><b>Threadinn / Checkinn</b> &mdash; Full-stack fashion e-commerce platform</summary>
 <br/>
 
+<img src="https://img.shields.io/badge/Django-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="Django" /> <img src="https://img.shields.io/badge/Flask-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="Flask" /> <img src="https://img.shields.io/badge/SQLite-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="SQLite" /> <img src="https://img.shields.io/badge/JavaScript-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="JavaScript" />
+
+
 | | |
 | :-- | :-- |
 | **Stack** | Django, Flask, Python, SQLite, HTML, CSS, JavaScript |
@@ -188,6 +207,9 @@ Checkinn is built in Flask on SQLite; Threadinn is a Django platform using the O
 <details>
 <summary><b>Akashic Record</b> &mdash; Manhwa database with semantic search (in progress)</summary>
 <br/>
+
+<img src="https://img.shields.io/badge/TypeScript-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="TypeScript" /> <img src="https://img.shields.io/badge/React-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="React" /> <img src="https://img.shields.io/badge/PostgreSQL-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/pgvector-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="pgvector" /> <img src="https://img.shields.io/badge/Prisma-1e1b4b?style=flat-square&labelColor=312e81&color=7c3aed" alt="Prisma" />
+
 
 | | |
 | :-- | :-- |
@@ -256,12 +278,13 @@ Undergraduate programme focused on AI and machine learning, with project work ac
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=JasanVirk&show_icons=true&hide_border=false&include_all_commits=true&count_private=true&title_color=a78bfa&text_color=c4b5fd&icon_color=7c3aed&bg_color=0d1117&border_color=312e81&ring_color=6d28d9" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JasanVirk&layout=compact&langs_count=8&title_color=a78bfa&text_color=c4b5fd&bg_color=0d1117&border_color=312e81" alt="Top languages" />
+<img height="190" src="https://raw.githubusercontent.com/JasanVirk/JasanVirk/output/stats.svg" alt="GitHub stats" />
+&nbsp;
+<img height="190" src="https://raw.githubusercontent.com/JasanVirk/JasanVirk/output/top-langs.svg" alt="Top languages" />
 
-<br/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=JasanVirk&theme=dark&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=C4B5FD&currStreakNum=E9D5FF&sideNums=E9D5FF&sideLabels=C4B5FD&dates=8B5CF6&stroke=312E81&border=312E81" alt="Streak stats" />
+<img width="620" src="https://raw.githubusercontent.com/JasanVirk/JasanVirk/output/streak.svg" alt="Streak stats" />
 
 </div>
 
@@ -271,7 +294,7 @@ Undergraduate programme focused on AI and machine learning, with project work ac
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=JasanVirk&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12" alt="GitHub trophies" />
+<img width="92%" src="https://raw.githubusercontent.com/JasanVirk/JasanVirk/output/trophies.svg" alt="GitHub trophies" />
 
 </div>
 
@@ -281,7 +304,7 @@ Undergraduate programme focused on AI and machine learning, with project work ac
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JasanVirk&bg_color=0d1117&color=a78bfa&line=7c3aed&point=e9d5ff&area=true&area_color=4f46e5&hide_border=true&radius=8" alt="Contribution activity graph" width="100%" />
+<img width="760" src="https://raw.githubusercontent.com/JasanVirk/JasanVirk/output/contribution-graph.svg" alt="Contribution activity" />
 
 </div>
 
