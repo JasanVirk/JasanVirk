@@ -17,7 +17,7 @@
 
 <br/><br/>
 
-<a href="https://github.com/JasanVirk/Portfolio"><img src="https://img.shields.io/badge/Portfolio-6d28d9?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
+<a href="https://portfolio-nores1.vercel.app"><img src="https://img.shields.io/badge/Portfolio-6d28d9?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/jasandeep-singh-56a340348/"><img src="https://img.shields.io/badge/LinkedIn-4f46e5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:jasandeep1909@gmail.com"><img src="https://img.shields.io/badge/Email-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/JasanVirk"><img src="https://img.shields.io/badge/GitHub-312e81?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -352,7 +352,7 @@ open_to:
 <a href="mailto:jasandeep1909@gmail.com"><img src="https://img.shields.io/badge/Gmail-jasandeep1909@gmail.com-7c3aed?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1e1b4b" alt="Gmail" /></a>
 <a href="https://www.linkedin.com/in/jasandeep-singh-56a340348/"><img src="https://img.shields.io/badge/LinkedIn-Jasandeep%20Singh-4f46e5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1e1b4b" alt="LinkedIn" /></a>
 <a href="https://github.com/JasanVirk"><img src="https://img.shields.io/badge/GitHub-JasanVirk-6d28d9?style=for-the-badge&logo=github&logoColor=white&labelColor=1e1b4b" alt="GitHub" /></a>
-<a href="https://github.com/JasanVirk/Portfolio"><img src="https://img.shields.io/badge/Portfolio-Source%20Code-312e81?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
+<a href="https://portfolio-nores1.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live%20Site-312e81?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
 
 </div>
 
